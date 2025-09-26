@@ -19,10 +19,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-  feed,
 }: Readonly<{
   children: React.ReactNode;
-  feed
 }>) {
   return (
     <html lang="en">
